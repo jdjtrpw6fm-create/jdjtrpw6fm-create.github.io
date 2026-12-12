@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -32,6 +33,7 @@
         <ul id="site-nav" class="nav-menu">
           <li><a href="#home" class="is-active" aria-current="true">Home</a></li>
           <li><a href="#about">About</a></li>
+          <li><a href="#quest-about">Quest Mode</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -55,11 +57,7 @@
         </div>
 
         <figure class="portrait-wrap">
-          <img
-            src="./profile.jpg"
-            width="800"
-            height="1000"
-            alt="Portrait of Fakhraddin Bayramli">
+          <img src="./profile.jpg" width="800" height="1000" alt="Portrait of Fakhraddin Bayramli">
         </figure>
       </div>
     </section>
@@ -110,6 +108,69 @@
       </div>
     </section>
 
+    <!-- INTERACTIVE QUEST MODE -->
+    <section id="quest-about" class="quest-section">
+      <div class="quest-header">
+        <div>
+          <span class="quest-tag">INTERACTIVE ABOUT • QUEST MODE</span>
+          <h2>Computer Engineering — Skill &amp; Quest Log</h2>
+        </div>
+
+        <div class="quest-stats">
+          <span id="xp-counter">25 / 100 XP</span>
+          <button type="button" id="reset-quest-btn" class="quest-reset-btn">Reset</button>
+        </div>
+      </div>
+
+      <div class="quest-progress-track"
+           role="progressbar"
+           aria-label="Quest experience"
+           aria-valuemin="0"
+           aria-valuemax="100"
+           aria-valuenow="25">
+        <div id="quest-progress-fill" class="quest-progress-fill"></div>
+      </div>
+
+      <div class="quest-grid">
+        <button type="button" class="quest-node active" data-quest="core" data-xp="25">
+          <span class="quest-lvl">LVL 01</span>
+          <strong>Engineering Mindset</strong>
+        </button>
+
+        <button type="button" class="quest-node" data-quest="web" data-xp="25">
+          <span class="quest-lvl">LVL 02</span>
+          <strong>Web &amp; GitHub Lab</strong>
+        </button>
+
+        <button type="button" class="quest-node" data-quest="systems" data-xp="25">
+          <span class="quest-lvl">LVL 03</span>
+          <strong>Systems &amp; Logic</strong>
+        </button>
+
+        <button type="button" class="quest-node" data-quest="side" data-xp="25">
+          <span class="quest-lvl">BONUS</span>
+          <strong>Side Quest: Grind</strong>
+        </button>
+      </div>
+
+      <div id="quest-detail-box" class="quest-detail-box" aria-live="polite">
+        <div class="quest-detail-top">
+          <h3 id="quest-title">LVL 01 · Engineering Mindset</h3>
+          <span id="quest-status" class="quest-badge">COMPLETED</span>
+        </div>
+
+        <p id="quest-desc">
+          Computer Engineering student focused on understanding how systems work under the hood, solving problems step by step, and turning ideas into working builds.
+        </p>
+
+        <button type="button" id="complete-quest-btn" class="quest-complete-btn">
+          Complete quest (+25 XP)
+        </button>
+
+        <p id="quest-feedback" class="quest-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
     <section id="projects" class="projects">
       <div class="container">
         <div class="section-intro">
@@ -121,11 +182,7 @@
         <div class="project-grid">
           <article class="project-card" data-kicker="Electronics">
             <button class="project-media" type="button" aria-label="Preview Button-Controlled LED">
-              <img
-                src="./project1.jpg"
-                width="2289"
-                height="1284"
-                alt="Breadboard circuit with a glowing red LED, a push button, jumper wires, and a powered supply module.">
+              <img src="./project1.jpg" width="2289" height="1284" alt="Breadboard circuit with a glowing red LED, a push button, jumper wires, and a powered supply module.">
             </button>
             <div class="project-body">
               <h3>Button-Controlled LED</h3>
@@ -151,11 +208,7 @@
 
           <article class="project-card" data-kicker="Classroom">
             <button class="project-media" type="button" aria-label="Preview Coding Workshop">
-              <img
-                src="./project2.jpg"
-                width="2176"
-                height="1257"
-                alt="A mentor helping a student work on a laptop in a classroom computer lab.">
+              <img src="./project2.jpg" width="2176" height="1257" alt="A mentor helping a student work on a laptop in a classroom computer lab.">
             </button>
             <div class="project-body">
               <h3>Coding Workshop</h3>
@@ -181,11 +234,7 @@
 
           <article class="project-card" data-kicker="Robotics">
             <button class="project-media" type="button" aria-label="Preview Line-Following Robot">
-              <img
-                src="./project3.jpg"
-                width="704"
-                height="1266"
-                alt="A small wheeled robot with a screen, stopped on a black tape line on the floor.">
+              <img src="./project3.jpg" width="704" height="1266" alt="A small wheeled robot with a screen, stopped on a black tape line on the floor.">
             </button>
             <div class="project-body">
               <h3>Line-Following Robot</h3>
@@ -268,48 +317,3 @@
   </dialog>
 </body>
 </html>
-<section id="quest-about" class="quest-section">
-  <div class="quest-header">
-    <div>
-      <span class="quest-tag">INTERACTIVE ABOUT • QUEST MODE</span>
-      <h2>Computer Engineering — Skill &amp; Quest Log</h2>
-    </div>
-    <div class="quest-stats">
-      <span id="xp-counter">25 / 100 XP</span>
-      <button type="button" id="reset-quest-btn" class="quest-reset-btn">Reset</button>
-    </div>
-  </div>
-
-  <div class="quest-progress-track">
-    <div id="quest-progress-fill" class="quest-progress-fill"></div>
-  </div>
-
-  <div class="quest-grid">
-    <button type="button" class="quest-node active" data-quest="core" data-xp="25">
-      <span class="quest-lvl">LVL 01</span>
-      <strong>Engineering Mindset</strong>
-    </button>
-    <button type="button" class="quest-node" data-quest="web" data-xp="25">
-      <span class="quest-lvl">LVL 02</span>
-      <strong>Web &amp; GitHub Lab</strong>
-    </button>
-    <button type="button" class="quest-node" data-quest="systems" data-xp="25">
-      <span class="quest-lvl">LVL 03</span>
-      <strong>Systems &amp; Logic</strong>
-    </button>
-    <button type="button" class="quest-node" data-quest="side" data-xp="25">
-      <span class="quest-lvl">BONUS</span>
-      <strong>Side Quest: Grind</strong>
-    </button>
-  </div>
-
-  <div id="quest-detail-box" class="quest-detail-box">
-    <div class="quest-detail-top">
-      <h3 id="quest-title">LVL 01 · Engineering Mindset</h3>
-      <span id="quest-status" class="quest-badge">UNLOCKED</span>
-    </div>
-    <p id="quest-desc">
-      Computer Engineering student focused on understanding how systems work under the hood, solving problems step by step, and turning ideas into working builds.
-    </p>
-  </div>
-</section>
