@@ -268,3 +268,48 @@
   </dialog>
 </body>
 </html>
+<section id="quest-about" class="quest-section">
+  <div class="quest-header">
+    <div>
+      <span class="quest-tag">INTERACTIVE ABOUT • QUEST MODE</span>
+      <h2>Computer Engineering — Skill &amp; Quest Log</h2>
+    </div>
+    <div class="quest-stats">
+      <span id="xp-counter">25 / 100 XP</span>
+      <button type="button" id="reset-quest-btn" class="quest-reset-btn">Reset</button>
+    </div>
+  </div>
+
+  <div class="quest-progress-track">
+    <div id="quest-progress-fill" class="quest-progress-fill"></div>
+  </div>
+
+  <div class="quest-grid">
+    <button type="button" class="quest-node active" data-quest="core" data-xp="25">
+      <span class="quest-lvl">LVL 01</span>
+      <strong>Engineering Mindset</strong>
+    </button>
+    <button type="button" class="quest-node" data-quest="web" data-xp="25">
+      <span class="quest-lvl">LVL 02</span>
+      <strong>Web &amp; GitHub Lab</strong>
+    </button>
+    <button type="button" class="quest-node" data-quest="systems" data-xp="25">
+      <span class="quest-lvl">LVL 03</span>
+      <strong>Systems &amp; Logic</strong>
+    </button>
+    <button type="button" class="quest-node" data-quest="side" data-xp="25">
+      <span class="quest-lvl">BONUS</span>
+      <strong>Side Quest: Grind</strong>
+    </button>
+  </div>
+
+  <div id="quest-detail-box" class="quest-detail-box">
+    <div class="quest-detail-top">
+      <h3 id="quest-title">LVL 01 · Engineering Mindset</h3>
+      <span id="quest-status" class="quest-badge">UNLOCKED</span>
+    </div>
+    <p id="quest-desc">
+      Computer Engineering student focused on understanding how systems work under the hood, solving problems step by step, and turning ideas into working builds.
+    </p>
+  </div>
+</section>
